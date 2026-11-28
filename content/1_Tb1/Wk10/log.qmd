@@ -1,0 +1,128 @@
+## 24/11/2026
+Right, haven't been able to dedicate much time this week to dissertation work.
+Brain is refusing to function, cannot get work done prior to supervisor meeting 26/11/2026; have postponed it to next week.
+
+## 27/11/2026
+My exam period and the winter break thereafter are right around the corner. 
+As such it is worth planning what needs doing over the winter break now. By the end of the Winter break I'd like/need to:
+
+* Have the interim report finished (mandatory formative)
+	* 2500 word formative report
+	* should include:
+		* Abstract (optional)
+		* Introduction
+		* Methods
+		* Progress/results to date
+		* Discussion of current results
+		* Future work
+* Submit pdf version of labbook aongside interim report (mandatory formative)
+* Have all 3 memory definitions implemented
+* Have explored the memory kernel definition as outlined by supervisor meeting on the 19/11/2026
+
+In terms of scheduling I have ~2-3 days over the next week and ~ 7-11 days over the Winter break (this depends on other work I need to do and how many days off I take). I'm hoping to do the memory kernel exploration over the next week, therefore leaving the interim report and other memor definition implementations to the Winter break.
+As such, I will need to ask my supervisors for:
+
+* Resources on implementing the memory backflow def
+* Resources on implementing the CP-divisibility def
+* Ask what is needed for the interim report
+	* The BB page gives a good sense of what i need to include
+	* Main thing i'm unsure of is what the discussion will look like given I haven't finished the investigation (I suspect it may be combined w/future work)
+* Apparently there will also be a formative viva in Wks 14-15?
+
+## 28/11/2026
+Right, back to it!
+Have attempted to fit the normed kernel to $e^{-at}cos(bt)$ (using scipy curvefit [@scipy])- it is not doing well at the moment. Tried fitting just the exponential, it isn't do a great job. Added a scale factor which may help. Does help as in:
+
+![Fit to $Ae^{-at}cos(bt)$ - exponential factor seems to fit reasonably, sinusoid doesn't](figures/fittingWscaleFactor.png){#fig-fittingWscaleFactor}
+
+It may be worth Fourier transforming this and seeing what that spits out.
+Using scipy fftpack.fft, it initially yields:
+
+![Fourier transform of normed kernel](figures/fourierTransform1.png){#fig-fourierTransform1}
+
+This is odd given that it thinks that the main frequency is about $0$. This is consistent with the fit in @fig-fittingWscaleFactor not picking up the sinusoidal behaviour, but is inconsistent with the apparent oscilatory behaviour in the kernel.
+
+Increasing the time series density yields similar results.
+Given that the fit seems to pull out the exponential decay, it may be worth normalizing the kernels using the decay term as @eq-normalizedKernel
+
+$$
+T_{norm}(t_{k}) = \frac{||T(t_{k})||}{A exp(at)}
+$${#eq-normalizedKernel}
+
+Well that doesn't seem right either:
+
+![Kernels divided by exponential decay term](figures/kernelNormedExp.png){#fig-kernelNormedExp}
+
+May be a division by 0 issue? May try fitting the exponential to the maximal values of $||T(t_{k})||$; less data but it may make this behave more sensibly. Doing so yields:
+
+![Exponential fit to peaks in $||T(t_{k})||$](figures/maxExpFit.png){#fig-maxExpFit}
+
+![$T_{norm}(t_{k})$ using the exponential fit to the peaks](figures/kernelDivideByExp.png){#fig-kernelDivideByExp}
+
+![Fourier transform to $T_{norm}(t_{k})$](figures/fourierTransform2.png){#fig-fourierTransform2}
+
+@fig-fourierTransform2 is better behaved then @fig-fourierTransform1 however still has that $0$ frequency peak.
+
+May be worth checking if this is an artefact of incorrect scipy fft usage. Going to do some testing.
+Ok doing such testing confirms my suspicion that i'm using this incorrectly. I suspect i'm misunderstanding how to use scipy.fftpack.fftfreq in order to generate the frequency domain. Yup, plugged in wrong timestep into scipy.fftpack.fftfreq.
+
+I'm stupid on a few fronts. firstly, i didn't actually increase the time sampling density (this doesn't change the results but still). Secondly, expanding $t_{max}$ helps the fourier transform:
+
+![Fourier transform of normed kernel for larger $t_{max}=50$](figures/fourierTransform3.png){#fig-fourierTransform3}
+
+Lastly, did some reading on the 0 peak [@fftPeak0Ref] and this may be due to the data's offset from 0. As such removing this offset should remove that peak. Doing so is proving to be non trivial... I think this may be because of the norming of the kernel. The running assumption has been that the normed kernel takes the form:
+
+$$
+||T(t)|| ~ Ae^{at}cos(bt)
+$${#eq-assumedKernel}
+
+however in retrospect this doesn't follow. $||T(t)||$ is always positive by virtue of being a norm. If anything the matrix components of $T(t_{k})$ may follow this decaying sinusoid, however the normed kernel shouldn't.
+As such, this analysis was doomed to fail since it was examining the wrong object.
+It is therefore worth looking at the matrix components instead. Reminder:
+
+$$
+T_{k} &= \begin{bmatrix} a_{k} & b_{k} \\ c_{k} & d_{k} \end{bmatrix} \\
+$$
+
+From last week's results, it appeared that $a=-c$, $b=-d$. It is worth testing this. The mean value for $|a+c|a\approx 2.67\cdot10^{-16}$. This is close to 0 and may be due to machine precision errors, however it may likewise represent a genuine difference. Plotting may help:
+
+![Memory kernel components $|a+c|$ for $t_{max}=50, \Delta t=0.1$](figures/aPlusC.png){#fig-aPlusC}
+
+![Memory kernel components $|a+c|$ for $t_{max}=50, \Delta t=0.01$](figures/aPlusCDense.png){#fig-aPlusCDense}
+
+This is interesting. The deviation seems to be bounded under some curve; eyeballing said curve it seems to follow a ~$\sqrt{t}$ relation, however this is a guess. Given this upper bound, the deviation between $a$ and $-c$ seems to grow over time. Furthermore, the deviation grows for smaller time steps.
+I strongly suspect this is a machine precision error. Particularly floating point precision errors. Quickly testing floating point precision by computing $0.1+0.2=0.30000000000000004$ with an error of $4\cdot10^{-17}$. This very rough test demonstrates floating point precision errors in the 17th digit. This is very roughly the order of the deviations $|a+c|$ (within a few orders of magnitude) Assuming that such floating point precision errors are roughly the 17th digit, and that they accumulate for increased number of sample points; floating point precision may explain this small deviation.
+However this is not guaranteed...
+
+For now i am going to assume that these deviations are small enough to be attributable to floating point precision errors.
+Performing a similar check for $|b+d|$ yields a mean $|b+d|\approx 6.28\cdot10^{-16}$ which is similarly small.
+
+As such i'll cautiously assume that the relations $a=-c$, $b=-d$ hold with a deviation due to floating point precision errors.
+
+Performing a similar exponential fit to the "c" component of the kernel yields:
+
+![$c$ component of memory kernel with exponential fit - Note the apparent "dual sinusoid" in the data](figures/cComponentFit.png){#fig-cComponentFit}
+
+Dividing out the exponetial fit thus yields:
+
+![$c$ component with exponential fit divided out](figures/cExpDivided.png){#fig-cExpDivided}
+
+Its unclear why the long t limit diverges. This would happen if the exponential fit resulted in smaller values for large t than expected. Fitting the exponential to the abs(peaks) of c didn't help. Nontheless, this does produce the following fourier transform:
+
+![$\mathcal{F}(c)$ - Max frequency at $f=0.68$, min frequency at $f0.30$](figures/cFourierTransform.png){#fig-cFourierTransform}
+
+Ignoring the fact that the frequency domain should be positive, and assuming that negative $\mathcal{F}(c)$ values have physical significance; there appear to be 2 dominant frequencies in the signal. This is generally consistent with the 2 apparent sinusoids in @fig-cComponentFit. 
+
+I'm unsure of the physical significance of this, however I have a hunch. I suspect that these correspond to the 2 most significant bath modes; i suspect that were @fig-cComponentFit examined more closely, far more sinusoids would become apparent corresponding to more bath couplings. 
+
+As such, i think next steps are:
+
+* Cleanup code - i've done many half baked experiments today, and this has produced a fair bit of spagheti code; cleaning this up may be worthwhile
+* Examine effect of bath modes:
+	* implement code to plot/examine single bath site evolutions 
+	* compare most significant bath site evolution to memory kernel components - if my hunch is correct, the most significant bath site's frequency should lineup with the most significant frequency in @fig-cFourierTransform
+* Validate memory kernel
+	* Ensure that kernel converges to limit over smaller timesteps
+	* Ensure it behaves reasonably in markovian regime
+
+This should hopefully provide an intuitive link between the structure of the bath and memory effects. This should also be visible in the case of different spectral functions - i'd imagine some spectral functions would have a greater effect from a wider range of bath modes, thus resulting in a broader range of contributing frequencies. TBD, not a today thing.

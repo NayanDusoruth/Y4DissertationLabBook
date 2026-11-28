@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>log – labBook</title>
+<title>log – Dissertation labbook: Driving Non Markovianity in open systems</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -20,7 +20,27 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -37,10 +57,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-4d9afe2b8d18ee9fa5d0d57b5ed4214d.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-bcb4737e8fbcf1e9dfc00b59f8305558.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-4d8b594121dd52e54118692cc759f5c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-dark-567b30ad711c8693efb6495feb883fb3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../../site_libs/bootstrap/bootstrap-4d8b594121dd52e54118692cc759f5c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -69,11 +93,202 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../styles.css">
 </head>
 
-<body class="nav-sidebar docked quarto-light">
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
@@ -97,7 +312,10 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="../../../">labBook</a> 
+      <a href="../../../">Dissertation labbook: Driving Non Markovianity in open systems</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
     </div>
       </div>
         <div class="mt-2 flex-shrink-0 align-items-center">
@@ -116,7 +334,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Pre reading</span></a>
+ <span class="menu-text">Pre TB1 work</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -126,6 +344,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="../../../content/0_preTb1/Wk0/ProjectInfo.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Project information</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../content/0_preTb1/Wk0/labbookNotesToSelf.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Labbook formatting notes</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -161,6 +385,12 @@ ul.task-list li input[type="checkbox"] {
   <div class="sidebar-item-container"> 
   <a href="../../../content/1_Tb1/Wk3/log.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Wk3 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../../content/1_Tb1/Wk3/projectState.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">State of the project 11/10/2026</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -312,8 +542,16 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">24/11/2026</a></li>
+  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">27/11/2026</a></li>
+  <li><a href="#section-2" id="toc-section-2" class="nav-link" data-scroll-target="#section-2">28/11/2026</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="log.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../content/1_Tb1/Wk1/log.html">TB1</a></li><li class="breadcrumb-item"><a href="../../../content/1_Tb1/Wk10/log.html">Wk10 Log</a></li></ol></nav></header>
@@ -322,11 +560,237 @@ ul.task-list li input[type="checkbox"] {
 
 
 
+<section id="section" class="level2">
+<h2 class="anchored" data-anchor-id="section">24/11/2026</h2>
+<p>Right, haven’t been able to dedicate much time this week to dissertation work. Brain is refusing to function, cannot get work done prior to supervisor meeting 26/11/2026; have postponed it to next week.</p>
+</section>
+<section id="section-1" class="level2">
+<h2 class="anchored" data-anchor-id="section-1">27/11/2026</h2>
+<p>My exam period and the winter break thereafter are right around the corner. As such it is worth planning what needs doing over the winter break now. By the end of the Winter break I’d like/need to:</p>
+<ul>
+<li>Have the interim report finished (mandatory formative)
+<ul>
+<li>2500 word formative report</li>
+<li>should include:
+<ul>
+<li>Abstract (optional)</li>
+<li>Introduction</li>
+<li>Methods</li>
+<li>Progress/results to date</li>
+<li>Discussion of current results</li>
+<li>Future work</li>
+</ul></li>
+</ul></li>
+<li>Submit pdf version of labbook aongside interim report (mandatory formative)</li>
+<li>Have all 3 memory definitions implemented</li>
+<li>Have explored the memory kernel definition as outlined by supervisor meeting on the 19/11/2026</li>
+</ul>
+<p>In terms of scheduling I have ~2-3 days over the next week and ~ 7-11 days over the Winter break (this depends on other work I need to do and how many days off I take). I’m hoping to do the memory kernel exploration over the next week, therefore leaving the interim report and other memor definition implementations to the Winter break. As such, I will need to ask my supervisors for:</p>
+<ul>
+<li>Resources on implementing the memory backflow def</li>
+<li>Resources on implementing the CP-divisibility def</li>
+<li>Ask what is needed for the interim report
+<ul>
+<li>The BB page gives a good sense of what i need to include</li>
+<li>Main thing i’m unsure of is what the discussion will look like given I haven’t finished the investigation (I suspect it may be combined w/future work)</li>
+</ul></li>
+<li>Apparently there will also be a formative viva in Wks 14-15?</li>
+</ul>
+</section>
+<section id="section-2" class="level2">
+<h2 class="anchored" data-anchor-id="section-2">28/11/2026</h2>
+<p>Right, back to it! Have attempted to fit the normed kernel to <span class="math inline">\(e^{-at}cos(bt)\)</span> (using scipy curvefit <span class="citation" data-cites="scipy">(<a href="#ref-scipy" role="doc-biblioref">Virtanen et al. 2020</a>)</span>)- it is not doing well at the moment. Tried fitting just the exponential, it isn’t do a great job. Added a scale factor which may help. Does help as in:</p>
+<div id="fig-fittingWscaleFactor" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fittingWscaleFactor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fittingWscaleFactor.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fittingWscaleFactor-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;1: Fit to <span class="math inline">\(Ae^{-at}cos(bt)\)</span> - exponential factor seems to fit reasonably, sinusoid doesn’t
+</figcaption>
+</figure>
+</div>
+<p>It may be worth Fourier transforming this and seeing what that spits out. Using scipy fftpack.fft, it initially yields:</p>
+<div id="fig-fourierTransform1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fourierTransform1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fourierTransform1.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fourierTransform1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;2: Fourier transform of normed kernel
+</figcaption>
+</figure>
+</div>
+<p>This is odd given that it thinks that the main frequency is about <span class="math inline">\(0\)</span>. This is consistent with the fit in <a href="#fig-fittingWscaleFactor" class="quarto-xref">Figure&nbsp;1</a> not picking up the sinusoidal behaviour, but is inconsistent with the apparent oscilatory behaviour in the kernel.</p>
+<p>Increasing the time series density yields similar results. Given that the fit seems to pull out the exponential decay, it may be worth normalizing the kernels using the decay term as <a href="#eq-normalizedKernel" class="quarto-xref">Equation&nbsp;1</a></p>
+<p><span id="eq-normalizedKernel"><span class="math display">\[
+T_{norm}(t_{k}) = \frac{||T(t_{k})||}{A exp(at)}
+\tag{1}\]</span></span></p>
+<p>Well that doesn’t seem right either:</p>
+<div id="fig-kernelNormedExp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-kernelNormedExp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/kernelNormedExp.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-kernelNormedExp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;3: Kernels divided by exponential decay term
+</figcaption>
+</figure>
+</div>
+<p>May be a division by 0 issue? May try fitting the exponential to the maximal values of <span class="math inline">\(||T(t_{k})||\)</span>; less data but it may make this behave more sensibly. Doing so yields:</p>
+<div id="fig-maxExpFit" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-maxExpFit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/maxExpFit.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-maxExpFit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;4: Exponential fit to peaks in <span class="math inline">\(||T(t_{k})||\)</span>
+</figcaption>
+</figure>
+</div>
+<div id="fig-kernelDivideByExp" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-kernelDivideByExp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/kernelDivideByExp.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-kernelDivideByExp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;5: <span class="math inline">\(T_{norm}(t_{k})\)</span> using the exponential fit to the peaks
+</figcaption>
+</figure>
+</div>
+<div id="fig-fourierTransform2" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fourierTransform2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fourierTransform2.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fourierTransform2-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;6: Fourier transform to <span class="math inline">\(T_{norm}(t_{k})\)</span>
+</figcaption>
+</figure>
+</div>
+<p><a href="#fig-fourierTransform2" class="quarto-xref">Figure&nbsp;6</a> is better behaved then <a href="#fig-fourierTransform1" class="quarto-xref">Figure&nbsp;2</a> however still has that <span class="math inline">\(0\)</span> frequency peak.</p>
+<p>May be worth checking if this is an artefact of incorrect scipy fft usage. Going to do some testing. Ok doing such testing confirms my suspicion that i’m using this incorrectly. I suspect i’m misunderstanding how to use scipy.fftpack.fftfreq in order to generate the frequency domain. Yup, plugged in wrong timestep into scipy.fftpack.fftfreq.</p>
+<p>I’m stupid on a few fronts. firstly, i didn’t actually increase the time sampling density (this doesn’t change the results but still). Secondly, expanding <span class="math inline">\(t_{max}\)</span> helps the fourier transform:</p>
+<div id="fig-fourierTransform3" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-fourierTransform3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/fourierTransform3.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-fourierTransform3-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;7: Fourier transform of normed kernel for larger <span class="math inline">\(t_{max}=50\)</span>
+</figcaption>
+</figure>
+</div>
+<p>Lastly, did some reading on the 0 peak <span class="citation" data-cites="fftPeak0Ref">(<a href="#ref-fftPeak0Ref" role="doc-biblioref">Leos313 2020</a>)</span> and this may be due to the data’s offset from 0. As such removing this offset should remove that peak. Doing so is proving to be non trivial… I think this may be because of the norming of the kernel. The running assumption has been that the normed kernel takes the form:</p>
+<p><span id="eq-assumedKernel"><span class="math display">\[
+||T(t)|| ~ Ae^{at}cos(bt)
+\tag{2}\]</span></span></p>
+<p>however in retrospect this doesn’t follow. <span class="math inline">\(||T(t)||\)</span> is always positive by virtue of being a norm. If anything the matrix components of <span class="math inline">\(T(t_{k})\)</span> may follow this decaying sinusoid, however the normed kernel shouldn’t. As such, this analysis was doomed to fail since it was examining the wrong object. It is therefore worth looking at the matrix components instead. Reminder:</p>
+<p><span class="math display">\[
+T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} \\
+\]</span></p>
+<p>From last week’s results, it appeared that <span class="math inline">\(a=-c\)</span>, <span class="math inline">\(b=-d\)</span>. It is worth testing this. The mean value for <span class="math inline">\(|a+c|a\approx 2.67\cdot10^{-16}\)</span>. This is close to 0 and may be due to machine precision errors, however it may likewise represent a genuine difference. Plotting may help:</p>
+<div id="fig-aPlusC" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-aPlusC-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/aPlusC.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-aPlusC-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;8: Memory kernel components <span class="math inline">\(|a+c|\)</span> for <span class="math inline">\(t_{max}=50, \Delta t=0.1\)</span>
+</figcaption>
+</figure>
+</div>
+<div id="fig-aPlusCDense" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-aPlusCDense-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/aPlusCDense.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-aPlusCDense-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;9: Memory kernel components <span class="math inline">\(|a+c|\)</span> for <span class="math inline">\(t_{max}=50, \Delta t=0.01\)</span>
+</figcaption>
+</figure>
+</div>
+<p>This is interesting. The deviation seems to be bounded under some curve; eyeballing said curve it seems to follow a ~<span class="math inline">\(\sqrt{t}\)</span> relation, however this is a guess. Given this upper bound, the deviation between <span class="math inline">\(a\)</span> and <span class="math inline">\(-c\)</span> seems to grow over time. Furthermore, the deviation grows for smaller time steps. I strongly suspect this is a machine precision error. Particularly floating point precision errors. Quickly testing floating point precision by computing <span class="math inline">\(0.1+0.2=0.30000000000000004\)</span> with an error of <span class="math inline">\(4\cdot10^{-17}\)</span>. This very rough test demonstrates floating point precision errors in the 17th digit. This is very roughly the order of the deviations <span class="math inline">\(|a+c|\)</span> (within a few orders of magnitude) Assuming that such floating point precision errors are roughly the 17th digit, and that they accumulate for increased number of sample points; floating point precision may explain this small deviation. However this is not guaranteed…</p>
+<p>For now i am going to assume that these deviations are small enough to be attributable to floating point precision errors. Performing a similar check for <span class="math inline">\(|b+d|\)</span> yields a mean <span class="math inline">\(|b+d|\approx 6.28\cdot10^{-16}\)</span> which is similarly small.</p>
+<p>As such i’ll cautiously assume that the relations <span class="math inline">\(a=-c\)</span>, <span class="math inline">\(b=-d\)</span> hold with a deviation due to floating point precision errors.</p>
+<p>Performing a similar exponential fit to the “c” component of the kernel yields:</p>
+<div id="fig-cComponentFit" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cComponentFit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/cComponentFit.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cComponentFit-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;10: <span class="math inline">\(c\)</span> component of memory kernel with exponential fit - Note the apparent “dual sinusoid” in the data
+</figcaption>
+</figure>
+</div>
+<p>Dividing out the exponetial fit thus yields:</p>
+<div id="fig-cExpDivided" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cExpDivided-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/cExpDivided.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cExpDivided-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;11: <span class="math inline">\(c\)</span> component with exponential fit divided out
+</figcaption>
+</figure>
+</div>
+<p>Its unclear why the long t limit diverges. This would happen if the exponential fit resulted in smaller values for large t than expected. Fitting the exponential to the abs(peaks) of c didn’t help. Nontheless, this does produce the following fourier transform:</p>
+<div id="fig-cFourierTransform" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-cFourierTransform-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<img src="figures/cFourierTransform.png" class="img-fluid figure-img">
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cFourierTransform-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Figure&nbsp;12: <span class="math inline">\(\mathcal{F}(c)\)</span> - Max frequency at <span class="math inline">\(f=0.68\)</span>, min frequency at <span class="math inline">\(f0.30\)</span>
+</figcaption>
+</figure>
+</div>
+<p>Ignoring the fact that the frequency domain should be positive, and assuming that negative <span class="math inline">\(\mathcal{F}(c)\)</span> values have physical significance; there appear to be 2 dominant frequencies in the signal. This is generally consistent with the 2 apparent sinusoids in <a href="#fig-cComponentFit" class="quarto-xref">Figure&nbsp;10</a>.</p>
+<p>I’m unsure of the physical significance of this, however I have a hunch. I suspect that these correspond to the 2 most significant bath modes; i suspect that were <a href="#fig-cComponentFit" class="quarto-xref">Figure&nbsp;10</a> examined more closely, far more sinusoids would become apparent corresponding to more bath couplings.</p>
+<p>As such, i think next steps are:</p>
+<ul>
+<li>Cleanup code - i’ve done many half baked experiments today, and this has produced a fair bit of spagheti code; cleaning this up may be worthwhile</li>
+<li>Examine effect of bath modes:
+<ul>
+<li>implement code to plot/examine single bath site evolutions</li>
+<li>compare most significant bath site evolution to memory kernel components - if my hunch is correct, the most significant bath site’s frequency should lineup with the most significant frequency in <a href="#fig-cFourierTransform" class="quarto-xref">Figure&nbsp;12</a></li>
+</ul></li>
+<li>Validate memory kernel
+<ul>
+<li>Ensure that kernel converges to limit over smaller timesteps</li>
+<li>Ensure it behaves reasonably in markovian regime</li>
+</ul></li>
+</ul>
+<p>This should hopefully provide an intuitive link between the structure of the bath and memory effects. This should also be visible in the case of different spectral functions - i’d imagine some spectral functions would have a greater effect from a wider range of bath modes, thus resulting in a broader range of contributing frequencies. TBD, not a today thing.</p>
 
 
-</main> <!-- /main -->
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-fftPeak0Ref" class="csl-entry" role="listitem">
+Leos313. 2020. <span>“Answer to "<span>Getting</span> <span>FFT</span> Result Peaks at 0 <span>Hz</span>".”</span> <em>Stack Overflow</em>. <a href="https://stackoverflow.com/a/64842920">https://stackoverflow.com/a/64842920</a>.
+</div>
+<div id="ref-scipy" class="csl-entry" role="listitem">
+Virtanen, Pauli, Ralf Gommers, Travis E. Oliphant, Matt Haberland, Tyler Reddy, David Cournapeau, Evgeni Burovski, et al. 2020. <span>“<span>SciPy</span> 1.0: Fundamental Algorithms for Scientific Computing in <span>Python</span>.”</span> <em>Nature Methods</em> 17 (3): 261–72. <a href="https://doi.org/10.1038/s41592-019-0686-2">https://doi.org/10.1038/s41592-019-0686-2</a>.
+</div>
+</div></section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
     const anchorJS = new window.AnchorJS();
     anchorJS.options = {

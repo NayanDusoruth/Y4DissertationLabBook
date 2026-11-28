@@ -1,10 +1,12 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 
-<meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.27">
+<head>
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+<meta charset="utf-8" />
+<meta name="generator" content="quarto-1.8.27" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
 
 
 <title>log – Dissertation labbook: Driving Non Markovianity in open systems</title>
@@ -42,29 +44,7 @@ div.csl-indent {
   margin-left: 2em;
 }</style>
 
-
-<script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
-<script src="../../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../../">
-<script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
-<script src="../../../site_libs/quarto-html/popper.min.js"></script>
-<script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="../../../site_libs/quarto-html/anchor.min.js"></script>
-<link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-4d9afe2b8d18ee9fa5d0d57b5ed4214d.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
-<script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-4d8b594121dd52e54118692cc759f5c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../../site_libs/bootstrap/bootstrap-dark-567b30ad711c8693efb6495feb883fb3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../../site_libs/bootstrap/bootstrap-4d8b594121dd52e54118692cc759f5c0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<!-- htmldependencies:E3FAD763 -->
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -123,10 +103,276 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../../../styles.css">
+<link rel="stylesheet" href="../../../styles.css" />
 </head>
 
-<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn"
+      data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" 
+      aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation"
+      onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <h1 class="quarto-secondary-nav-title no-breadcrumbs"></h1>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" role="link"
+        aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation"
+        onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="/">
+      Dissertation labbook: Driving Non Markovianity in open systems
+      </a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">home</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1"  role="navigation" aria-expanded="true">
+ <span class="menu-text">Pre TB1 work</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/0_preTb1/Wk0/ProjectInfo.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Project information</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/0_preTb1/Wk0/labbookNotesToSelf.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Labbook formatting notes</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/0_preTb1/Wk0/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk0 Log</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2"  role="navigation" aria-expanded="true">
+ <span class="menu-text">TB1</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk1/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk1 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk2/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk2 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk3/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk3 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk3/projectState.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">State of the project 11/10/2026</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk4/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk4 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk5/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk5 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk6/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk6 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk7/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk7 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk8/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk8 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk9/log.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Wk9 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk10/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk10 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk11/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk11 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/1_Tb1/Wk12/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk12 Log</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3"  role="navigation" aria-expanded="true">
+ <span class="menu-text">Winter break</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/2_WinterHoliday/WinterHoliday/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Winter holiday Log</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4"  role="navigation" aria-expanded="true">
+ <span class="menu-text">TB2</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk13/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk13 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk14/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk14 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk15/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk15 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk16/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk16 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk17/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk17 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk18/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk18 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk19/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk19 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk20/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk20 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk21/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk21 Log</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="/content/3_Tb2/Wk22/log.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Wk22 Log</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" ></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <div id="quarto-toc-target"></div>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+<script id = "quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -290,277 +536,18 @@ window.Quarto = {
     }
   </script>
 
-<div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
-  <nav class="quarto-secondary-nav">
-    <div class="container-fluid d-flex">
-      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
-        <i class="bi bi-layout-text-sidebar-reverse"></i>
-      </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../content/1_Tb1/Wk1/log.html">TB1</a></li><li class="breadcrumb-item"><a href="../../../content/1_Tb1/Wk9/log.html">Wk9 Log</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
-        </a>
-      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
-        <i class="bi bi-search"></i>
-      </button>
-    </div>
-  </nav>
-</header>
-<!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
-<!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
-    <div class="pt-lg-2 mt-2 text-left sidebar-header">
-    <div class="sidebar-title mb-0 py-0">
-      <a href="../../../">Dissertation labbook: Driving Non Markovianity in open systems</a> 
-        <div class="sidebar-tools-main">
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
-</div>
-    </div>
-      </div>
-        <div class="mt-2 flex-shrink-0 align-items-center">
-        <div class="sidebar-search">
-        <div id="quarto-search" class="" title="Search"></div>
-        </div>
-        </div>
-    <div class="sidebar-menu-container"> 
-    <ul class="list-unstyled mt-1">
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">home</span></a>
-  </div>
-</li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
- <span class="menu-text">Pre TB1 work</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/0_preTb1/Wk0/ProjectInfo.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Project information</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/0_preTb1/Wk0/labbookNotesToSelf.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Labbook formatting notes</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/0_preTb1/Wk0/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk0 Log</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
- <span class="menu-text">TB1</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk1/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk1 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk2/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk2 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk3/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk3 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk3/projectState.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">State of the project 11/10/2026</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk4/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk4 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk5/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk5 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk6/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk6 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk7/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk7 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk8/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk8 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk9/log.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Wk9 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk10/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk10 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk11/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk11 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/1_Tb1/Wk12/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk12 Log</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
- <span class="menu-text">Winter break</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/2_WinterHoliday/WinterHoliday/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Winter holiday Log</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">TB2</span></a>
-          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
-      </div>
-      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk13/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk13 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk14/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk14 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk15/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk15 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk16/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk16 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk17/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk17 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk18/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk18 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk19/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk19 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk20/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk20 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk21/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk21 Log</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../../../content/3_Tb2/Wk22/log.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Wk22 Log</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-    </ul>
-    </div>
-</nav>
-<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
-<!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+
+
+<nav id="TOC" role="doc-toc">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#section" id="toc-section" class="nav-link active" data-scroll-target="#section">17/11/2026</a></li>
-  <li><a href="#section-1" id="toc-section-1" class="nav-link" data-scroll-target="#section-1">19/11/2026</a></li>
+  <li><a href="#section" id="toc-section">17/11/2026</a></li>
+  <li><a href="#section-1" id="toc-section-1">19/11/2026</a></li>
   </ul>
-<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="log.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
-    </div>
-<!-- main -->
-<main class="content" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../../content/1_Tb1/Wk1/log.html">TB1</a></li><li class="breadcrumb-item"><a href="../../../content/1_Tb1/Wk9/log.html">Wk9 Log</a></li></ol></nav></header>
-
-
-
-
-
+</nav>
 <section id="section" class="level2">
-<h2 class="anchored" data-anchor-id="section">17/11/2026</h2>
+<h2>17/11/2026</h2>
 <p>Right, recap; have implemented memory kernel computation, however its a 2x2 matrix; so what its terms represent isn’t exactly clear. Tried to analytically relate these terms to more intuitive quantities, however haven’t reached an end there.</p>
 <p>I think it may be worth going back to the code; and actually plotting some things. Sure its unclear what exactly should be plot; but given its a 2x2 matrix, there’s a limited number of things to plot. Plotting all of these may help me understand the analytics at play.</p>
 <p>As such, given:</p>
@@ -586,50 +573,50 @@ w_{k}=b_{k}+d_{k}=1+c_{1}(t_{k})-c_{0}(t_{k}) - \sum_{j=1}^{k}v_{j}(1-c_{0}(t_{k
 \tag{4}\]</span></span></p>
 <p>Where max(_{i}) is the largest eigenvalue of operator A. Quick search reveals this def to be the “spectral norm” <span class="citation" data-cites="spectralNorm">(<a href="#ref-spectralNorm" role="doc-biblioref">Weisstein n.d.</a>)</span>; reading np docs it can be implemented using numpy.linalg.norm, however this is apparently slow according to <span class="citation" data-cites="spectralNormStackOverflow">(<a href="#ref-spectralNormStackOverflow" role="doc-biblioref">ali_m 2015</a>)</span>; given hermitian operators (which this should be), so can speed it up.</p>
 <p>Ok, have got a basic plot:</p>
-<div id="fig-normedKernelFirstAttempt" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
+<div id="fig-normedKernelFirstAttempt" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-fig">
 <div aria-describedby="fig-normedKernelFirstAttempt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="figures/normedKernelFirstAttempt.png" class="img-fluid figure-img">
+<img src="figures/normedKernelFirstAttempt.png" class="img-fluid" />
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normedKernelFirstAttempt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;1: System evolution (black line) and memory kernel (scatter points)
+Figure 1: System evolution (black line) and memory kernel (scatter points)
 </figcaption>
 </figure>
 </div>
 <p>And this leads me to believe i’ve implemented something wrong. I sincerely doubt that the memory kernel diverges for a well behaved evolution. I flipped a sign in one of the computations; fixing that provides:</p>
-<div id="fig-normedKernelFixedAttempt" class="quarto-float quarto-figure quarto-figure-center anchored">
-<figure class="quarto-float quarto-float-fig figure">
+<div id="fig-normedKernelFixedAttempt" class="quarto-float quarto-figure quarto-figure-center">
+<figure class="quarto-float quarto-float-fig">
 <div aria-describedby="fig-normedKernelFixedAttempt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="figures/normedKernelFixedAttempt.png" class="img-fluid figure-img">
+<img src="figures/normedKernelFixedAttempt.png" class="img-fluid" />
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-normedKernelFixedAttempt-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: System evolution (black line) and memory kernel (scatter points)
+Figure 2: System evolution (black line) and memory kernel (scatter points)
 </figcaption>
 </figure>
 </div>
-<p>Which seems a lot more reasonable. Actually not, most of those values (save the first) are 0s… ok for some reason the summation term in <a href="#eq-transferTensorTransform2" class="quarto-xref">Equation&nbsp;5</a></p>
+<p>Which seems a lot more reasonable. Actually not, most of those values (save the first) are 0s… ok for some reason the summation term in <a href="#eq-transferTensorTransform2" class="quarto-xref">Equation 5</a></p>
 <p><span id="eq-transferTensorTransform2"><span class="math display">\[
 T_{k} = \Lambda_{k}-\sum_{j=1}^{k}T_{j}\Lambda_{k-j}
 \tag{5}\]</span></span></p>
 <p>is exactly equaling to <span class="math inline">\(\Lambda_{k}\)</span>, causing it to cancel out exactly. Ok was indexing that summation wrong; have fixed… Odd behaviour, switching from the manual implementation of spectral norm to numpy’s built in helps, but still odd behaviour:</p>
-<p><img src="figures/normedKernelFixedNonMarkovian.png" id="fig-normedKernelFixedNonMarkovian" class="img-fluid" alt="System evolution (black line) and memory kernel (scatter points) for T_{max}=50, \delta t=1">.</p>
+<p><img src="figures/normedKernelFixedNonMarkovian.png" id="fig-normedKernelFixedNonMarkovian" class="img-fluid" alt="System evolution (black line) and memory kernel (scatter points) for T_{max}=50, \delta t=1" />.</p>
 <p>With some discontinuous jumping between two general trends. Increasing the timestep produces:</p>
-<p><img src="figures/normedKernelHigherTimeStep.png" id="fig-normedKernelHigherTimeStep" class="img-fluid" alt="System evolution (black line) and memory kernel (scatter points) for T_{max}=50, \delta t=0.1">.</p>
+<p><img src="figures/normedKernelHigherTimeStep.png" id="fig-normedKernelHigherTimeStep" class="img-fluid" alt="System evolution (black line) and memory kernel (scatter points) for T_{max}=50, \delta t=0.1" />.</p>
 <p>Which seems to “converge” these two trends to more constant values. This apparent convergence is expected; as <span class="math inline">\(\delta t\to 0\)</span>, the transfer tensor should approach the memory kernel; this is somewhat illustrated by <span class="citation" data-cites="analyticalTransferTensor2026">(<a href="#ref-analyticalTransferTensor2026" role="doc-biblioref">Morillas-Rozas et al. 2026</a>)</span> fig 3. Given that <strong>?@fig-normedKernelHigherTimeStep</strong> uses non markovian standard parameters, the kernel should go to 0 which it does for one of the trends, not the other. I wonder if i’m just not using the numpy function correctly… It seems i am… Numpy has some other matrix norms; gonna quickly try some of the others… The “frobenius norm” is similiarly discontinuous:</p>
-<p><img src="figures/frobeniusNormedKernel.png" id="fig-frobeniusNormedKernel" class="img-fluid" alt="System evolution (black line) and frobenius normed memory kernel (scatter points) for T_{max}=50, \delta t=1">.</p>
+<p><img src="figures/frobeniusNormedKernel.png" id="fig-frobeniusNormedKernel" class="img-fluid" alt="System evolution (black line) and frobenius normed memory kernel (scatter points) for T_{max}=50, \delta t=1" />.</p>
 <p>As is the “nuclear norm”:</p>
-<p><img src="figures/nuclearNormedKernel.png" id="fig-nuclearNormedKernel" class="img-fluid" alt="System evolution (black line) and nuclear normed memory kernel (scatter points) for T_{max}=50, \delta t=1">.</p>
+<p><img src="figures/nuclearNormedKernel.png" id="fig-nuclearNormedKernel" class="img-fluid" alt="System evolution (black line) and nuclear normed memory kernel (scatter points) for T_{max}=50, \delta t=1" />.</p>
 <p>hmmmmmmmm… It may be worth trying to figure out if there is an actual discontinuity in the tensor, or if it’s an artefact of the norm. A first step to doing so would be to plot the components of <span class="math inline">\(T\)</span> and see if there’s any obvious discontinuity there.</p>
 <p>A bit of a crude plot, however plotting the real components of <span class="math inline">\(T\)</span> yields:</p>
-<p><img src="figures/memoryKernelComponents.png" id="fig-memoryKernelComponents" class="img-fluid" alt="memory kernel matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=50, \delta t=1">.</p>
+<p><img src="figures/memoryKernelComponents.png" id="fig-memoryKernelComponents" class="img-fluid" alt="memory kernel matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=50, \delta t=1" />.</p>
 <p>Which also shows this discontinuity… This tensor is expressed in terms of the dynamic map, going to check its components as well:</p>
-<p><img src="figures/dynamicMapComponents.png" id="fig-dynamicMapComponents" class="img-fluid" alt="Dynamic map matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=50, \delta t=1">.</p>
+<p><img src="figures/dynamicMapComponents.png" id="fig-dynamicMapComponents" class="img-fluid" alt="Dynamic map matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=50, \delta t=1" />.</p>
 <p>So the dynamic map is continuous, but the memory kernel may not be… (i say may not because <strong>?@fig-memoryKernelComponents</strong> only shows the real components of each term).</p>
 <p>Increasing <span class="math inline">\(\delta t=1 \to 0.5\)</span> doesn’t qualitatively change anything:</p>
-<p><img src="figures/kernelComponentsDenser.png" id="fig-kernelComponentsDenser" class="img-fluid" alt="memory kernel matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=50, \delta t=0.5">.</p>
+<p><img src="figures/kernelComponentsDenser.png" id="fig-kernelComponentsDenser" class="img-fluid" alt="memory kernel matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=50, \delta t=0.5" />.</p>
 <p>Can check continuity of the memory kernel itself by examining <span class="math inline">\(||T_{k}-T_{k-1}||\)</span>; going to use spectral norm for this.</p>
-<p><img src="figures/kernelContinuity.png" id="fig-kernelContinuity" class="img-fluid" alt="||T_{k}-T_{k-1}|| for T_{max}=50, \delta t=1">.</p>
-<p><img src="figures/kernelContinuityDense.png" id="fig-kernelContinuityDense" class="img-fluid" alt="||T_{k}-T_{k-1}|| for T_{max}=50, \delta t=0.1">.</p>
+<p><img src="figures/kernelContinuity.png" id="fig-kernelContinuity" class="img-fluid" alt="||T_{k}-T_{k-1}|| for T_{max}=50, \delta t=1" />.</p>
+<p><img src="figures/kernelContinuityDense.png" id="fig-kernelContinuityDense" class="img-fluid" alt="||T_{k}-T_{k-1}|| for T_{max}=50, \delta t=0.1" />.</p>
 <p>Its interesting how the norm seems to jump between the “continuous” part and <span class="math inline">\(||T_{k}-T_{k-1}||=1\)</span> for 2 points, then back to the “continuous” part. I wonder if (for some reason) some reflection or rotation transformation is being applied s.t <span class="math inline">\(AT_{k}=V_{k}\)</span>, <span class="math inline">\(AAT_{k}=W_{k}\)</span>, <span class="math inline">\(AAAT_{k}=T_{k}\)</span>, <span class="math inline">\(||T_{k}-V_{k}||=1\)</span>, <span class="math inline">\(||V_{k}-W_{k}||=1\)</span>…</p>
 <p>Copy/pasting the first few memory kernels from the code output yields:</p>
 <p><span class="math display">\[
@@ -646,14 +633,14 @@ T_{8} &amp;= \begin{bmatrix} -0.02601805-5.96955427\cdot 10^{-18}i &amp; 0.00995
 \end{align}
 \]</span></p>
 <p>Which is interesting. It seems to be almost a <span class="math inline">\(T_{k}=T_{k-1}-T_{k-2}\)</span> behaviour (with some additional wibbliness). It may have been another indexing problem…</p>
-<p>For context, <a href="#eq-transferTensorTransform2" class="quarto-xref">Equation&nbsp;5</a> is 1-indexed, the code is 0 indexed. First attempt, summation was running <span class="math inline">\(j\in[0, k]\)</span> which resulted in diverging behaviour, second attempt summation was running <span class="math inline">\(j\in[0, k-1]\)</span> resulting in this discontinuous behaviour; trying <span class="math inline">\(j\in[1, k]\)</span> yields:</p>
-<p><img src="figures/kernelIndexAttempt.png" id="fig-kernelIndexAttempt" class="img-fluid" alt="System evolution (black line) and normed memory kernel (scatter points) for T_{max}=50, \delta t=1">.</p>
+<p>For context, <a href="#eq-transferTensorTransform2" class="quarto-xref">Equation 5</a> is 1-indexed, the code is 0 indexed. First attempt, summation was running <span class="math inline">\(j\in[0, k]\)</span> which resulted in diverging behaviour, second attempt summation was running <span class="math inline">\(j\in[0, k-1]\)</span> resulting in this discontinuous behaviour; trying <span class="math inline">\(j\in[1, k]\)</span> yields:</p>
+<p><img src="figures/kernelIndexAttempt.png" id="fig-kernelIndexAttempt" class="img-fluid" alt="System evolution (black line) and normed memory kernel (scatter points) for T_{max}=50, \delta t=1" />.</p>
 <p>which seems reasonable. Attempting this for a markovian evolution:</p>
-<p><img src="figures/markovianKernelIndex.png" id="fig-markovianKernelIndex" class="img-fluid" alt="System evolution (black line) and normed memory kernel (scatter points) for T_{max}=50, \delta t=1, \beta=7, \mu=0.1, f_{pre}=0.2, D=2">.</p>
+<p><img src="figures/markovianKernelIndex.png" id="fig-markovianKernelIndex" class="img-fluid" alt="System evolution (black line) and normed memory kernel (scatter points) for T_{max}=50, \delta t=1, \beta=7, \mu=0.1, f_{pre}=0.2, D=2" />.</p>
 <p>hmmmm, less reasonable… May curtail the first two memory kernels; see what that produces?</p>
-<p><img src="figures/kernelMarkovianCurtailed.png" id="fig-kernelMarkovianCurtailed" class="img-fluid" alt="System evolution (black line) and normed memory kernel (scatter points) for T_{max}=10, \delta t=0.1, \beta=7, \mu=0.1, f_{pre}=0.2, D=2 - curtailed first 2 points">.</p>
+<p><img src="figures/kernelMarkovianCurtailed.png" id="fig-kernelMarkovianCurtailed" class="img-fluid" alt="System evolution (black line) and normed memory kernel (scatter points) for T_{max}=10, \delta t=0.1, \beta=7, \mu=0.1, f_{pre}=0.2, D=2 - curtailed first 2 points" />.</p>
 <p>now THAT looks more reasonable. Examining the components in a similar manner yields:</p>
-<p><img src="figures/kernelComponentsFixed.png" id="fig-kernelComponentsFixed" class="img-fluid" alt="memory kernel matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=10, \delta t=0.1, \beta=7, \mu=0.1, f_{pre}=0.2, D=2">.</p>
+<p><img src="figures/kernelComponentsFixed.png" id="fig-kernelComponentsFixed" class="img-fluid" alt="memory kernel matrix T_{k} &amp;= \begin{bmatrix} a_{k} &amp; b_{k} \\ c_{k} &amp; d_{k} \end{bmatrix} components for T_{max}=10, \delta t=0.1, \beta=7, \mu=0.1, f_{pre}=0.2, D=2" />.</p>
 <p>Which illustrates a lot of structure. There does appear to be a symmetry between $a,c&amp; and <span class="math inline">\(b,d\)</span>; so it seems that <span class="math inline">\(v=a+c\)</span>, <span class="math inline">\(w=b+d\)</span> from last week may actually be useful to look at.</p>
 <p>A few things to note:</p>
 <ul>
@@ -663,7 +650,7 @@ T_{8} &amp;= \begin{bmatrix} -0.02601805-5.96955427\cdot 10^{-18}i &amp; 0.00995
 <p>Going to put this down for today; have other things i need to do, but progress!</p>
 </section>
 <section id="section-1" class="level2">
-<h2 class="anchored" data-anchor-id="section-1">19/11/2026</h2>
+<h2>19/11/2026</h2>
 <p>Supervisor meeting went well, general discussion points:</p>
 <ul>
 <li>fit memory kernel to exp decay * sinusoidal</li>
@@ -677,12 +664,13 @@ T_{8} &amp;= \begin{bmatrix} -0.02601805-5.96955427\cdot 10^{-18}i &amp; 0.00995
 <li>the wierd wibbles of bath evolution!</li>
 </ul></li>
 </ul>
-
-
-
-</section>
-
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="quarto-navigation-envelope" class="hidden">
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyLXRpdGxl">Dissertation labbook: Driving Non Markovianity in open systems</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1uYXZiYXItdGl0bGU=">Dissertation labbook: Driving Non Markovianity in open systems</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1uZXh0">Wk10 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1wcmV2">Wk8 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9pbmRleC5odG1saG9tZQ==">home</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMQ==">Pre TB1 work</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzBfcHJlVGIxL1drMC9Qcm9qZWN0SW5mby5odG1sUHJvamVjdC1pbmZvcm1hdGlvbg==">Project information</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzBfcHJlVGIxL1drMC9sYWJib29rTm90ZXNUb1NlbGYuaHRtbExhYmJvb2stZm9ybWF0dGluZy1ub3Rlcw==">Labbook formatting notes</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzBfcHJlVGIxL1drMC9sb2cuaHRtbFdrMC1Mb2c=">Wk0 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMg==">TB1</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMS9sb2cuaHRtbFdrMS1Mb2c=">Wk1 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMi9sb2cuaHRtbFdrMi1Mb2c=">Wk2 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMy9sb2cuaHRtbFdrMy1Mb2c=">Wk3 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMy9wcm9qZWN0U3RhdGUuaHRtbFN0YXRlLW9mLXRoZS1wcm9qZWN0LTExLzEwLzIwMjY=">State of the project 11/10/2026</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drNC9sb2cuaHRtbFdrNC1Mb2c=">Wk4 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drNS9sb2cuaHRtbFdrNS1Mb2c=">Wk5 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drNi9sb2cuaHRtbFdrNi1Mb2c=">Wk6 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drNy9sb2cuaHRtbFdrNy1Mb2c=">Wk7 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drOC9sb2cuaHRtbFdrOC1Mb2c=">Wk8 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drOS9sb2cuaHRtbFdrOS1Mb2c=">Wk9 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMTAvbG9nLmh0bWxXazEwLUxvZw==">Wk10 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMTEvbG9nLmh0bWxXazExLUxvZw==">Wk11 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzFfVGIxL1drMTIvbG9nLmh0bWxXazEyLUxvZw==">Wk12 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tMw==">Winter break</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzJfV2ludGVySG9saWRheS9XaW50ZXJIb2xpZGF5L2xvZy5odG1sV2ludGVyLWhvbGlkYXktTG9n">Winter holiday Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOnF1YXJ0by1zaWRlYmFyLXNlY3Rpb24tNA==">TB2</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTMvbG9nLmh0bWxXazEzLUxvZw==">Wk13 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTQvbG9nLmh0bWxXazE0LUxvZw==">Wk14 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTUvbG9nLmh0bWxXazE1LUxvZw==">Wk15 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTYvbG9nLmh0bWxXazE2LUxvZw==">Wk16 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTcvbG9nLmh0bWxXazE3LUxvZw==">Wk17 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTgvbG9nLmh0bWxXazE4LUxvZw==">Wk18 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMTkvbG9nLmh0bWxXazE5LUxvZw==">Wk19 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMjAvbG9nLmh0bWxXazIwLUxvZw==">Wk20 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMjEvbG9nLmh0bWxXazIxLUxvZw==">Wk21 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWludC1zaWRlYmFyOi9jb250ZW50LzNfVGIyL1drMjIvbG9nLmh0bWxXazIyLUxvZw==">Wk22 Log</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWJyZWFkY3J1bWJzLVRCMQ==">TB1</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLWJyZWFkY3J1bWJzLVdrOS1Mb2c=">Wk9 Log</span></p>
+</div>
+<div id="quarto-meta-markdown" class="hidden">
+<p><span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGF0aXRsZQ==">Dissertation labbook: Driving Non Markovianity in open systems</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLXR3aXR0ZXJjYXJkdGl0bGU=">Dissertation labbook: Driving Non Markovianity in open systems</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nY2FyZHRpdGxl">Dissertation labbook: Driving Non Markovianity in open systems</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW1ldGFzaXRlbmFtZQ==">Dissertation labbook: Driving Non Markovianity in open systems</span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLXR3aXR0ZXJjYXJkZGVzYw=="></span> <span class="hidden quarto-markdown-envelope-contents" data-render-id="cXVhcnRvLW9nY2FyZGRkZXNj"></span></p>
+</div>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
 <div id="ref-spectralNormStackOverflow" class="csl-entry" role="listitem">
 ali_m. 2015. <span>“Answer to "<span>Computing</span> the Spectral Norms of <span>~</span>1m <span>Hermitian</span> Matrices: ‘Numpy.linalg.norm‘ Is Too Slow".”</span> <em>Stack Overflow</em>. <a href="https://stackoverflow.com/a/33627240">https://stackoverflow.com/a/33627240</a>.
 </div>
@@ -692,8 +680,11 @@ Morillas-Rozas, Marcel, Alberto López-García, Gonzalo Reina Rivero, Jianshu Ca
 <div id="ref-spectralNorm" class="csl-entry" role="listitem">
 Weisstein, Eric W. n.d. <span>“Spectral <span>Norm</span>.”</span> Text. Wolfram Research, Inc. Accessed November 17, 2026. <a href="https://mathworld.wolfram.com/SpectralNorm.html">https://mathworld.wolfram.com/SpectralNorm.html</a>.
 </div>
-</div></section></div></main> <!-- /main -->
-<script id="quarto-html-after-body" type="application/javascript">
+</div>
+</section>
+
+</main> <!-- /main -->
+<script id = "quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
@@ -1108,7 +1099,6 @@ Weisstein, Eric W. n.d. <span>“Spectral <span>Norm</span>.”</span> Text. Wol
   </script>
 </div> <!-- /content -->
 
+</body>
 
-
-
-</body></html>
+</html>
