@@ -774,5 +774,16 @@
       "TB1",
       "Wk10 Log"
     ]
+  },
+  {
+    "objectID": "content/1_Tb1/Wk10/log.html#section-3",
+    "href": "content/1_Tb1/Wk10/log.html#section-3",
+    "title": "Dissertation labbook: Driving Non Markovianity in open systems",
+    "section": "02/12/2026",
+    "text": "02/12/2026\nNote to self, when fitting component of T, need to abs value result for exp fit, else negwtive sinusoid valus suppress value and may cause wierd division by 0 error when normalizing",
+    "crumbs": [
+      "TB1",
+      "Wk10 Log"
+    ]
   }
 ]

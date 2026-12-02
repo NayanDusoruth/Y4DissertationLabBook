@@ -126,3 +126,10 @@ As such, i think next steps are:
 	* Ensure it behaves reasonably in markovian regime
 
 This should hopefully provide an intuitive link between the structure of the bath and memory effects. This should also be visible in the case of different spectral functions - i'd imagine some spectral functions would have a greater effect from a wider range of bath modes, thus resulting in a broader range of contributing frequencies. TBD, not a today thing.
+
+
+## 02/12/2026
+
+Note to self, when fitting component of T, need to abs value result for exp fit, else negwtive sinusoid valus suppress value and may cause wierd division by 0 error when normalizing
+
+## 03/12/2026 Supervisor meeting
