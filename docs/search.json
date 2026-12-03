@@ -785,5 +785,16 @@
       "TB1",
       "Wk10 Log"
     ]
+  },
+  {
+    "objectID": "content/1_Tb1/Wk10/log.html#supervisor-meeting",
+    "href": "content/1_Tb1/Wk10/log.html#supervisor-meeting",
+    "title": "Dissertation labbook: Driving Non Markovianity in open systems",
+    "section": "03/12/2026 Supervisor meeting",
+    "text": "03/12/2026 Supervisor meeting\n\nanalysis of a+c=0 - do first step of analysis by hand, recurive arg\nlook up for autocorrelation function relation in kernel\n\nsymbolic regression - type of fitting\nshare the data\n\nwinter plans:\n\ninterim report\nBuild machinery for:\n\nBLP - (Breuer, Laine, and Piilo 2009) - may need to take choice of distance measure; choice of 2 initial - distance in occupation is default choice - occupations that maximise measure\nRHP/CP divisibility - useful paper (CPdiv2011?) - eq 4, take der, pseudo invert, extract L(t) use Eq 6 - note P_{d}^{+} represents maximally entangled state - exact meaning thereof is\nRHP - may be better than BLP because def in terms of map instead of specific states\n\nMAYBE chain mapping",
+    "crumbs": [
+      "TB1",
+      "Wk10 Log"
+    ]
   }
 ]

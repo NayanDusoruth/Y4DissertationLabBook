@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.16.0 (TeX Live 2023)  (format=lualatex 2023.10.29)  28 NOV 2026 15:43
+This is LuaHBTeX, Version 1.16.0 (TeX Live 2023)  (format=lualatex 2023.10.29)  3 DEC 2026 10:18
  restricted system commands enabled.
 **log.tex
 (./log.tex
@@ -1058,6 +1058,6 @@ gin_kern, 492 glyph, 80 attribute, 68 glue_spec, 80 attribute_list, 2 temp, 3 wr
 ite, 11 pdf_dest, 3 pdf_colorstack nodes
    avail lists: 1:5,2:3,3:1,4:1,5:5,10:5,12:1
  44269 multiletter control sequences out of 65536+600000
- 40 fonts using 11044807 bytes
+ 40 fonts using 11044847 bytes
  108i,5n,121p,10616b,330s stack positions out of 10000i,1000n,20000p,200000b,200000s
 !  ==> Fatal error occurred, no output PDF file produced!

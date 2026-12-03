@@ -133,3 +133,16 @@ This should hopefully provide an intuitive link between the structure of the bat
 Note to self, when fitting component of T, need to abs value result for exp fit, else negwtive sinusoid valus suppress value and may cause wierd division by 0 error when normalizing
 
 ## 03/12/2026 Supervisor meeting
+
+* analysis of a+c=0 - do first step of analysis by hand, recurive arg
+* look up for autocorrelation function relation in kernel 
+	* symbolic regression - type of fitting
+	* share the data
+
+* winter plans:
+	* interim report
+	* Build machinery for:
+		* BLP - [@MeasureForNonMarkovianity2009] - may need to take choice of distance measure; choice of 2 initial - distance in occupation is default choice - occupations that maximise measure
+		* RHP/CP divisibility - useful paper [@CPdiv2011] - eq 4, take der, pseudo invert, extract L(t) use Eq 6 - note P_{d}^{+} represents maximally entangled state - exact meaning thereof is 
+		* RHP - may be better than BLP because def in terms of map instead of specific states
+	* MAYBE chain mapping
